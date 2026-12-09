@@ -6,23 +6,17 @@
 
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome Business Process Observability Banner" width="100%" />
 
+<br/><br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Business-Process-Observability?style=social)](https://github.com/ishandutta2007/Awesome-Business-Process-Observability/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Business-Process-Observability?style=social)](https://github.com/ishandutta2007/Awesome-Business-Process-Observability/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishanuutta2007?label=Follow" /></a>
 
 </div>
 
@@ -116,9 +110,7 @@ This repository tracks the end-to-end business process observability stack:
 
 ## 📊 Sector Overview & Market Dynamics
 
-
-
-> The convergence of **Application Observability** and **Process Intelligence / Mining** represents a **$25B+ enterprise software market** accelerated by distributed microservices, hybrid ERP estates, and autonomous AI agent workflows. Observability leaders (**Dynatrace**, **Cisco AppDynamics**, **Datadog**, **New Relic**, **Splunk**) now capture business events directly inside distributed traces, while process intelligence and workflow platforms (**Celonis**, **SAP Signavio**, **UiPath**, **Camunda**, **Pega**) provide deep process-step analytics—and open-source teams build custom process observability pipelines atop **OpenTelemetry**, **Temporal**, **Camunda**, **SigNoz**, and **PM4Py**.
+> 🌐 **Market Size & Fragmentation:** The convergence of **Application Observability**, **Business Transaction Monitoring (BTM)**, and **Process Intelligence / Mining** represents a **$25B+ enterprise software market** accelerated by distributed microservices, hybrid ERP estates, and autonomous AI agent workflows. The sector is **moderately fragmented**—not a winner-take-all market—split between full-stack observability suites (**Dynatrace**, **Cisco AppDynamics**, **Datadog**, **New Relic**, **Splunk**) that embed business events into distributed traces, and specialized process intelligence & workflow platforms (**Celonis**, **SAP Signavio**, **Camunda**) that lead in ERP event-log mining and BPMN orchestration.
 
 
 
@@ -149,3 +141,31 @@ Below is a detailed comparison of commercial SaaS platforms for Business Process
 | **[Dynatrace (Business Processes Monitoring)](https://dynatrace.com)** | **~$16B+ Market Cap** (NYSE: DT; $1.6B+ annual revenue) | ⚡ Purpose-built **Business Processes Monitoring** powered by **Grail** data lakehouse, **OneAgent** business events, and **Davis AI** to track multi-step processes and dollar-at-risk in real time. | Live multi-step business flow tracking, SLA monitoring, Davis causal AI & Smartscape topology | **Consumption-based DPS** (Starts **~$0.08/hour** per 8 GiB host + Grail business event ingest/query) | **15-day free trial** with full Business Processes Monitoring, Grail & Davis AI |
 
 | **[Celonis](https://celonis.com)** | **$13B Valuation** ($1.4B+ raised, Series D unicorn) | 🌟 Market-leading **Process Intelligence** platform capturing real-time operational telemetry across ERPs, CRMs, and custom apps via the **Process Intelligence Graph** and OCPM. | Real-time streaming event ingestion, Object-Centric Process Mining, KPI alerts & AI agents | **Starts ~$50,000–$250,000+/year** (Enterprise licensing scoped by processes & data volume) | **Permanent Free Plan** (Up to **1 GB** data upload, **100K rows/table** sandbox limits) & **Celonis Academic** |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+1. **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) — 📊 Open-source observability & business KPI visualization platform uniting metrics, logs, traces, and SLA dashboards.
+2. **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) — ⚡ Fair-code workflow automation & AI agent orchestration with built-in execution logs and step-level observability.
+3. **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers) — 🔄 Programmatic workflow orchestration platform with DAG-level SLA monitoring, task duration heatmaps, and lineage.
+4. **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers) — 🔍 OpenTelemetry-native APM, distributed tracing, and business-event analytics powered by ClickHouse.
+5. **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers) — 🧵 CNCF graduated distributed tracing system for end-to-end transaction correlation across microservices.
+6. **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers) — 🚀 Cloud-native observability platform for logs, metrics, traces, and real-time business event streams.
+7. **[Temporal](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers) — ⏱️ Durable execution engine with full workflow history, state-transition visibility, and retry/timeout observability.
+8. **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers) — 🛰️ APM and service mesh observability platform with distributed business-transaction topology mapping.
+9. **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers) — 🔎 Distributed search & analytics engine powering Trace Analytics and business-process log correlation.
+10. **[bpmn-js](https://github.com/bpmn-io/bpmn-js)** [![GitHub stars](https://img.shields.io/github/stars/bpmn-io/bpmn-js?style=social&color=white)](https://github.com/bpmn-io/bpmn-js/stargazers) — 🗺️ BPMN 2.0 rendering toolkit and web modeler for embedding live process heatmaps and execution overlays.
+11. **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers) — 📡 Vendor-agnostic telemetry pipeline for collecting, transforming, and routing traces, metrics, and business context.
+12. **[Grafana Tempo](https://github.com/grafana/tempo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers) — 🗄️ High-scale, cost-effective distributed tracing backend with TraceQL for querying business-process spans.
+13. **[Camunda](https://github.com/camunda/camunda)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers) — ⚙️ Process orchestration engine (Zeebe) for executing and monitoring end-to-end BPMN workflows at scale.
+14. **[PM4Py](https://github.com/pm4py/pm4py-core)** [![GitHub stars](https://img.shields.io/github/stars/pm4py/pm4py-core?style=social&color=white)](https://github.com/pm4py/pm4py-core/stargazers) — 🐍 Leading Python process mining library for event-log discovery, conformance checking, and OCEL 2.0 analytics.
+15. **[Apromore](https://github.com/apromore/ApromoreCore)** [![GitHub stars](https://img.shields.io/github/stars/apromore/ApromoreCore?style=social&color=white)](https://github.com/apromore/ApromoreCore/stargazers) — 📈 Open-source process mining & predictive process monitoring platform for bottleneck and SLA analysis.
+
+---
+
+## Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Process-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Process-Observability&type=date&legend=top-left)
