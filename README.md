@@ -169,3 +169,17 @@ Below is a detailed comparison of commercial SaaS platforms for Business Process
 
 ## Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Business-Process-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Business-Process-Observability&type=date&legend=top-left)
+
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Business Process Observability**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it and submit a PR to add new tools, platforms, or resources
+- 📢 **Share** it with your team, community, or on social media
+
+☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
